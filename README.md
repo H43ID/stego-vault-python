@@ -10,6 +10,14 @@
 
 ---
 
+## 🚀 Live Demo
+
+👉 [Open StegoVault](https://stego-vault-python-tglpz7li8nsbzbrcehfo8g.streamlit.app/)
+
+---
+
+## Run Locally
+
 ## What is StegoVault?
 
 StegoVault combines two techniques to hide messages with zero trace:
